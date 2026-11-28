@@ -39,6 +39,10 @@ assert(!entrance.includes('<spline-viewer'),'Entrance uses the badge-free Spline
 assert(!entrance.includes('kanishk-presenting.jpg')&&!entrance.includes('entry-intro'),'Entrance stays a single static screen');
 const portfolio=await readFile(resolve(root,'portfolio/index.html'),'utf8');
 assert(portfolio.includes('I design digital')&&portfolio.includes('Frontend developer')&&portfolio.includes('Evrayn'),'Professional portfolio home is present');
+for(const anchor of ['id="evrayn"','id="currently-building"','id="selected-work"','id="research"','id="diaries"','id="leadership"'])assert(portfolio.includes(anchor),'Flagship section '+anchor);
+for(const slug of ['evrayn-site','swastik-portfolio','tathya','esc'])assert(portfolio.includes(`/projects/${slug}/`),'Work You Can Feel card: '+slug);
+assert(portfolio.includes('/media/tathya-interface.webp')&&portfolio.includes('/media/swastik-portfolio.webp'),'Approved public screenshots are shown');
+assert(portfolio.includes('EXPERIENCE CONCEPT · NOT PRODUCT UI'),'MAHITI visual is identified as a concept');
 assert(portfolio.includes('rel="canonical"')&&portfolio.includes('og:image'),'Portfolio SEO metadata is present');
 assert((await readFile(resolve(root,'hacke-diaries/index.html'),'utf8')).includes('Behind the builds.'),'HACKE DIARIES archive is present');
 assert((await readFile(resolve(root,'achievements/agentic-hour-2026/index.html'),'utf8')).includes('/hacke-diaries/agentic-hour-2026/'),'Recognition links to the diary');

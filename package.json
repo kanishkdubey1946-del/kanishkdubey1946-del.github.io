@@ -16,6 +16,7 @@
     "build:worker": "vinext build",
     "check:pages": "node scripts/check-pages.mjs",
     "check:events": "node scripts/check-events.mjs",
+    "check:research": "node scripts/check-research.mjs",
     "check:studio": "node scripts/check-content.mjs",
     "diary:init": "node scripts/diary-media.mjs init",
     "diary:import": "node scripts/diary-media.mjs import",
