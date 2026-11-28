@@ -1,8 +1,8 @@
 {
   "person": {
     "name": "Kanishk Dubey",
-    "intro": "I design digital experiences and build intelligent products. Frontend development and UI/UX lead my work; agentic AI, research and entrepreneurship extend it.",
-    "bio": "I’m Kanishk Dubey, a frontend developer and UI/UX designer studying Computer Science and Data Analytics at IIT Patna. I founded Evrayn, design and build client websites, and develop AI products with a research mindset.",
+    "intro": "I founded Evrayn and build at the intersection of design, agentic AI, research and entrepreneurship. Frontend development and UI/UX are core strengths in a broader practice of intelligent products and connected systems.",
+    "bio": "I’m Kanishk Dubey, Founder of Evrayn, agentic AI developer, frontend developer and UI/UX designer at IIT Patna. I build research-driven products, expressive interfaces and collaborative engineering systems, and serve as Sub-Coordinator of the Mech-X Robotics Club.",
     "location": "Nagpur, India",
     "email": "kanishkdubey1946@gmail.com",
     "github": "https://github.com/kanishkdubey1946-del",
@@ -807,7 +807,7 @@
       "title": "Founder",
       "organization": "Evrayn",
       "period": "2026 — Present",
-      "body": "I founded Evrayn and designed and developed its website. Studio serves client work, Labs holds experiments and Ventures explores products."
+      "body": "I founded Evrayn and designed and developed its website. Studio explores client solutions, Labs supports research and experiments, and Ventures develops product ideas."
     },
     {
       "title": "Freelance AI & Web Developer",
