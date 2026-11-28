@@ -1,12 +1,5 @@
 [
   {
-    "name": "ESC---Buildx",
-    "language": "TypeScript",
-    "description": "Education access and ESC Connect prototype.",
-    "url": "https://github.com/kanishkdubey1946-del/ESC---Buildx",
-    "upstream": ""
-  },
-  {
     "name": "ESC",
     "language": "TypeScript",
     "description": "Adaptive learning and specialist AI agents.",
@@ -25,13 +18,6 @@
     "language": "TypeScript",
     "description": "This portfolio and its content studio.",
     "url": "https://github.com/kanishkdubey1946-del/kanishkdubey1946-del.github.io",
-    "upstream": ""
-  },
-  {
-    "name": "HALO",
-    "language": "",
-    "description": "Public repository; project details to follow.",
-    "url": "https://github.com/kanishkdubey1946-del/HALO",
     "upstream": ""
   },
   {
@@ -88,13 +74,6 @@
     "language": "JavaScript",
     "description": "NodeMCU soil monitoring and web dashboard.",
     "url": "https://github.com/kanishkdubey1946-del/agrobot-smart-irrigation-system",
-    "upstream": ""
-  },
-  {
-    "name": "agobot-smart-irrigation-system",
-    "language": "JavaScript",
-    "description": "Earlier irrigation-system repository.",
-    "url": "https://github.com/kanishkdubey1946-del/agobot-smart-irrigation-system",
     "upstream": ""
   }
 ]

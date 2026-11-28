@@ -44,3 +44,5 @@ next-env.d.ts
 /outputs/
 /work/
 *.tsbuildinfo
+/.local/
+/.playwright-mcp/

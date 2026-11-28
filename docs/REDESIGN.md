@@ -1,4 +1,6 @@
-# Kanishk Dubey — student portfolio redesign
+# Previous redesign notes
+
+This file describes the earlier student portfolio direction. For the current professional portfolio transformation, see [Portfolio v3 review](PORTFOLIO_V3_REVIEW.md) and [Owner guide](OWNER_GUIDE.md).
 
 The design leads with Kanishk as an IIT Patna student, developer, AI/IoT builder, and research contributor. White and cool gray surfaces, charcoal text, cobalt accents, generous editorial typography, and real project visuals replace the previous dark orbital theme.
 

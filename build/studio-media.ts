@@ -10,10 +10,11 @@ export function studioMedia(): Plugin {
     configureServer(server) {
       server.middlewares.use('/media', async (req, res, next) => {
         const name = (req.url || '').split('?')[0];
-        if (!/^\/upload-[0-9a-f-]+\.(png|jpg|webp|mp4|webm)$/.test(name)) return next();
+        if (!/^\/upload-[0-9a-f-]+(?:-thumb)?\.(png|jpg|webp|mp4|webm)$/.test(name)) return next();
         if (req.method !== 'GET' && req.method !== 'HEAD') { res.writeHead(405); res.end(); return; }
         try {
-          const body = await readFile(resolve(server.config.root, 'public/media', name.slice(1)));
+          const filename=name.slice(1);
+          const body = await readFile(resolve(server.config.root, '.local/uploads', filename)).catch(()=>readFile(resolve(server.config.root, 'public/media', filename)));
           const extension = name.split('.').pop()!;
           const types: Record<string, string> = { png: 'image/png', jpg: 'image/jpeg', webp: 'image/webp', mp4: 'video/mp4', webm: 'video/webm' };
           const headers = { 'Content-Type': types[extension], 'Accept-Ranges': 'bytes', 'Cache-Control': 'no-cache', 'X-Content-Type-Options': 'nosniff' };

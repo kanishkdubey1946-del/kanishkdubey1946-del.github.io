@@ -1,8 +1,8 @@
 {
   "person": {
     "name": "Kanishk Dubey",
-    "intro": "I build at the intersection of AI, connected hardware, and the web. Turning curiosity into systems people can actually use.",
-    "bio": "I’m Kanishk, a BS–MS student in Computer Science & Data Analytics at IIT Patna. I work across AI-assisted products, IoT prototypes, and research — following a problem from the first question to a working system.",
+    "intro": "I design digital experiences and build intelligent products. Frontend development and UI/UX lead my work; agentic AI, research and entrepreneurship extend it.",
+    "bio": "I’m Kanishk Dubey, a frontend developer and UI/UX designer studying Computer Science and Data Analytics at IIT Patna. I founded Evrayn, design and build client websites, and develop AI products with a research mindset.",
     "location": "Nagpur, India",
     "email": "kanishkdubey1946@gmail.com",
     "github": "https://github.com/kanishkdubey1946-del",
@@ -14,12 +14,12 @@
       "slug": "esc",
       "title": "ESC",
       "subtitle": "A clearer next step in learning.",
-      "category": "AI systems",
+      "category": "Frontend & AI",
       "year": "2026",
       "status": "Working prototype",
       "published": true,
       "featured": true,
-      "summary": "An adaptive study companion connecting questions, specialist help, practice, and personalised study plans in one workspace.",
+      "summary": "An adaptive learning workspace with diagnostic quizzes, mastery tracking, personalised study plans and twelve specialist AI agents.",
       "tags": [
         "React",
         "TypeScript",
@@ -30,15 +30,15 @@
       ],
       "repo": "https://github.com/kanishkdubey1946-del/ESC",
       "demo": "https://esc-study-companion-web.onrender.com/",
-      "image": "/media/esc.webp",
-      "imageAlt": "ESC homepage showing its learning companion and specialist workflow",
+      "image": "/media/esc-interface-v3.webp",
+      "imageAlt": "Live ESC learning companion interface with specialist navigation and workspace entry",
       "visual": "esc",
-      "role": "Product development & adaptive learning workflows",
-      "team": "Hack & Jam project",
+      "role": "Learning workflows and React/TypeScript interface contribution",
+      "team": "Collaborative ESC project",
       "upstream": "",
       "recognition": "Runner-up · Hack & Jam 2026; 2nd rank · Code for Community 2026",
       "problem": "Studying often means switching between a chatbot, notes, practice questions, and a planner. ESC brings those activities into a connected flow, so a question leads to useful practice and a plan for what comes next.",
-      "approach": "I worked on the personalised learning experience: combining performance signals with topic-level guidance and relevant resources. The application includes conversational assistance, a specialist studio, and an adaptive learning workspace.",
+      "approach": "I developed learning workflows and contributed to the React and TypeScript interface. The wider team built the specialist agents and supporting product architecture.",
       "decisions": [
         {
           "title": "Keep the conversation central",
@@ -59,8 +59,8 @@
         "Explanation + practice",
         "Study plan"
       ],
-      "outcome": "Runner-up at Hack & Jam, Anjuman College of Engineering and Technology, on 2 August 2026. The event’s community partner was GDG Nagpur.",
-      "limitations": "Actively developed prototype. A September local audit found live generation unavailable in that environment; provider reliability and complete export testing remain ongoing work.",
+      "outcome": "ESC earned runner-up recognition at Hack & Jam and Code for Community, Second Edition.",
+      "limitations": "A working prototype. Live model generation depends on provider configuration and availability; the interface and learning flow are not evidence of a production service.",
       "next": "Connect the source library, practice tools, and saved plans more consistently, and improve reliable generation."
     },
     {
@@ -84,7 +84,7 @@
       "image": "",
       "imageAlt": "",
       "visual": "agrobot",
-      "role": "Hardware design, firmware & dashboard",
+      "role": "Hardware, firmware and web dashboard development",
       "team": "IIT Patna · Capstone-I",
       "upstream": "",
       "recognition": "",
@@ -111,7 +111,7 @@
         "Web dashboard"
       ],
       "outcome": "Built as a Capstone-I prototype at IIT Patna. My résumé documents hardware, enclosure, telemetry, and dashboard work.",
-      "limitations": "The public README marks server/database integration and the final end-to-end test as pending. No measured farm deployment or water-saving result is claimed.",
+      "limitations": "Capstone prototype. End-to-end integration and field validation are still pending; there is no measured water-saving or deployment result.",
       "next": "Validate the complete data path and compare sensor behaviour across soil conditions before field deployment."
     },
     {
@@ -135,10 +135,10 @@
       ],
       "repo": "https://github.com/aDiii1633/drishti",
       "demo": "https://drishti-eight-pearl.vercel.app/",
-      "image": "",
-      "imageAlt": "",
+      "image": "/media/drishti-interface.webp",
+      "imageAlt": "Public Drishti team demo showing its answer-evaluation landing interface and control-desk route",
       "visual": "drishti",
-      "role": "Research writing & capture-system architecture",
+      "role": "Research writing and ESP32-S3 camera capture-system work",
       "team": "Team Shiny · IIT Patna",
       "upstream": "https://github.com/aDiii1633/drishti",
       "recognition": "",
@@ -164,8 +164,8 @@
         "Human moderation",
         "Audit trail"
       ],
-      "outcome": "Research manuscript in preparation, with a documented capture architecture and evaluation workflow. Team and upstream credit are preserved.",
-      "limitations": "The software works with uploaded or browser-captured answer sheets. The repository documents the physical camera provider as a planned, uncertified integration; a separate team post describes a hackathon capture-system build. The manuscript is in preparation, and measured grading accuracy and hardware performance remain to be validated.",
+      "outcome": "The team reached the FAR AWAY offline finals, the Fund My Crazy Top 50 Build in Public stage, and the Build What Moves India National Top 250 list at #118. The research manuscript is in preparation.",
+      "limitations": "The public software demo and the physical capture path are separate stages of the team work. There is no verified school-board adoption, measured grading accuracy or published research paper.",
       "next": "Evaluate capture quality and review outcomes using an appropriate, permissioned test dataset."
     },
     {
@@ -192,12 +192,12 @@
       "image": "",
       "imageAlt": "",
       "visual": "comet",
-      "role": "Agent orchestration & API workflows",
+      "role": "Repository documentation",
       "team": "Collaborative project · Webcmd Hackathon",
       "upstream": "https://github.com/raunakiitp/COMET",
       "recognition": "",
       "problem": "Research and planning cross tools and specialisms. A useful agent system coordinates those handoffs while retaining context.",
-      "approach": "I worked on an orchestration layer, API adapters, retry logic, and monitoring hooks. The workspace brings together business and student workflows, uploaded sources, and specialist chat.",
+      "approach": "The linked team repository describes a multi-agent research and planning prototype using OpenAI. My visible contribution to that repository is documentation. I do not attribute its agent implementation to myself.",
       "decisions": [
         {
           "title": "Give each agent a responsibility",
@@ -214,8 +214,8 @@
         "Specialist agents",
         "Structured report"
       ],
-      "outcome": "An orchestration prototype demonstrated in a live pipeline, as documented in my résumé.",
-      "limitations": "A collaborative prototype. Agent workflows depend on configured model providers, supported tools, and source availability.",
+      "outcome": "Collaborative Webcmd Hackathon prototype with a public team repository.",
+      "limitations": "My visible repository contribution is documentation. Earlier portfolio claims about my orchestration and API implementation are not supported by the available contribution record.",
       "next": "Make recovery and the relationship between sources, agent outputs, and saved reports easier to follow."
     },
     {
@@ -224,7 +224,7 @@
       "subtitle": "From materials to a scientific investigation.",
       "category": "Research",
       "year": "2025–26",
-      "status": "Collaborative research",
+      "status": "Hackathon prototype",
       "published": true,
       "featured": false,
       "summary": "A scientific workspace for exploring materials, crystal structures, evidence graphs, and genomics through guided, AI-assisted investigations.",
@@ -241,7 +241,7 @@
       "image": "",
       "imageAlt": "",
       "visual": "catalyst",
-      "role": "Contributor · quantum VQE exploration",
+      "role": "Quantum VQE exploration within a collaborative team",
       "team": "Collaborative project · RIT Quant-A-Thon",
       "upstream": "",
       "recognition": "Finalist · RIT Quant-A-Thon 2026",
@@ -282,7 +282,7 @@
         "Education access",
         "Product analytics"
       ],
-      "repo": "https://github.com/kanishkdubey1946-del/ESC---Buildx",
+      "repo": "",
       "demo": "",
       "image": "",
       "imageAlt": "",
@@ -310,38 +310,267 @@
         "Follow-up"
       ],
       "outcome": "A publicly available prototype and product analytics overview in the ESC Buildx repository.",
-      "limitations": "The README labels its benchmark figures as demo presentation data. They are not measured performance claims.",
+      "limitations": "The previously linked ESC Buildx repository currently returns 404. The case is retained as an existing portfolio record, with no live source or independently verified product metrics.",
       "next": "Validate the student and teacher journeys with users and replace demonstration data with observed results."
+    },
+    {
+      "slug": "portfolio-site",
+      "title": "Personal portfolio",
+      "subtitle": "An interactive identity, grounded in real work.",
+      "category": "Frontend & UI/UX",
+      "year": "2026",
+      "status": "Live website",
+      "published": true,
+      "featured": true,
+      "summary": "An editorial portfolio with a 3D entrance, responsive project case studies, an achievement archive and a personal event journal.",
+      "tags": [
+        "Creative frontend",
+        "Responsive design",
+        "Interaction design",
+        "Information architecture"
+      ],
+      "repo": "https://github.com/kanishkdubey1946-del/kanishkdubey1946-del.github.io",
+      "demo": "https://kanishkdubey1946-del.github.io/portfolio/",
+      "image": "/media/portfolio-home.webp",
+      "imageAlt": "Kanishk Dubey portfolio hero showing editorial typography, project presentation portrait and direct work links",
+      "visual": "portfolio",
+      "role": "Design, frontend development and content architecture",
+      "team": "Independent work",
+      "upstream": "",
+      "recognition": "",
+      "problem": "A portfolio needs to make creative frontend skill, product thinking and individual contribution clear within a short visit.",
+      "approach": "I combined editorial type, a recognisable 3D entrance, responsive case studies and direct routes to evidence. The site uses a structured content file and a static page generator for GitHub Pages.",
+      "decisions": [
+        {
+          "title": "Keep the entrance optional",
+          "body": "The interactive robot establishes character, while a direct link lets visitors reach the portfolio immediately."
+        },
+        {
+          "title": "Separate recognition from reflection",
+          "body": "Achievements document outcomes; HACKE DIARIES holds event stories and photographs when available."
+        }
+      ],
+      "architecture": [
+        "Identity",
+        "Selected work",
+        "Case studies",
+        "Contact"
+      ],
+      "outcome": "A live, responsive portfolio with public case studies and an accessible direct route to the work.",
+      "limitations": "The 3D entrance depends on an external Spline scene. Personal event photographs will be added only after review.",
+      "next": "Continue adding approved project media and personal photo albums."
+    },
+    {
+      "slug": "evrayn-site",
+      "title": "Evrayn website",
+      "subtitle": "A website for a company that builds in three modes.",
+      "category": "Frontend & UI/UX",
+      "year": "2026",
+      "status": "Live website",
+      "published": true,
+      "featured": true,
+      "summary": "The company website I designed and developed, presenting Studio client work, Labs experiments and Ventures products.",
+      "tags": [
+        "Website design",
+        "Frontend development",
+        "Responsive design",
+        "Brand identity"
+      ],
+      "repo": "",
+      "demo": "https://evrayn.com/",
+      "image": "/media/evrayn-site.webp",
+      "imageAlt": "Evrayn homepage showing its typography, identity and Studio, Labs and Ventures navigation",
+      "visual": "evrayn",
+      "role": "Website design and frontend development; Founder of Evrayn",
+      "team": "Evrayn company website",
+      "upstream": "",
+      "recognition": "",
+      "problem": "Evrayn needed a clear identity and a way to explain client services, experiments and its own product initiatives.",
+      "approach": "I designed and developed a responsive website that makes Studio, Labs and Ventures distinct while keeping one visual identity.",
+      "decisions": [
+        {
+          "title": "Three clear paths",
+          "body": "Studio, Labs and Ventures let visitors understand the different forms of work without conflating them."
+        },
+        {
+          "title": "An expressive entrance",
+          "body": "Typography and motion introduce the company before visitors explore its work."
+        }
+      ],
+      "architecture": [
+        "Entrance",
+        "Studio",
+        "Labs",
+        "Ventures"
+      ],
+      "outcome": "The company website is live at evrayn.com.",
+      "limitations": "The site represents the company. Individual product contributions are attributed separately.",
+      "next": "Continue documenting approved company work with specific roles."
+    },
+    {
+      "slug": "tathya",
+      "title": "Tathya (तथ्य)",
+      "subtitle": "Structured investigation with human review.",
+      "category": "Research & AI",
+      "year": "2026",
+      "status": "Active research and development",
+      "published": true,
+      "featured": false,
+      "summary": "Research-driven investigative AI exploring evidence-grounded inquiry, source attribution and human review.",
+      "tags": [
+        "Investigative AI",
+        "Source attribution",
+        "Human review"
+      ],
+      "repo": "",
+      "demo": "",
+      "image": "",
+      "imageAlt": "",
+      "visual": "tathya",
+      "role": "Research and product development",
+      "team": "The Agentic Hour project",
+      "upstream": "",
+      "recognition": "Winner · The Agentic Hour, GDG Nagpur, 15 November 2026",
+      "problem": "Investigations need a way to organize questions, examine sources and keep human judgement visible.",
+      "approach": "Tathya explores structured investigation and evidence-grounded research. Public details are limited while research and development continue.",
+      "decisions": [
+        {
+          "title": "Keep source attribution visible",
+          "body": "The public direction emphasizes traceable sources and human review."
+        }
+      ],
+      "architecture": [
+        "Question",
+        "Sources",
+        "Investigation",
+        "Human review"
+      ],
+      "outcome": "Winner at The Agentic Hour, GDG Nagpur, on 15 November 2026.",
+      "limitations": "Research is in progress. No accuracy, scientific validation or production-readiness claim is made.",
+      "next": "Continue research and publish more only when approved."
+    },
+    {
+      "slug": "mahiti",
+      "title": "MAHITI",
+      "subtitle": "A voice-first direction for civic guidance.",
+      "category": "Research & AI",
+      "year": "2026",
+      "status": "Under development",
+      "published": true,
+      "featured": false,
+      "summary": "A civic technology concept exploring voice-first guidance for government services, documents, procedures and local offices.",
+      "tags": [
+        "Civic technology",
+        "Voice interface",
+        "Agentic AI"
+      ],
+      "repo": "",
+      "demo": "",
+      "image": "",
+      "imageAlt": "",
+      "visual": "mahiti",
+      "role": "Concept and product development",
+      "team": "Early-stage project",
+      "upstream": "",
+      "recognition": "",
+      "problem": "Government procedures can be hard to navigate when requirements and next steps are scattered.",
+      "approach": "The concept explores voice-first interaction, document guidance and clearer procedural steps. Accessible physical kiosks are a longer-term idea.",
+      "decisions": [
+        {
+          "title": "Start with guidance",
+          "body": "The proposed experience focuses on explaining requirements and next steps before any physical rollout."
+        }
+      ],
+      "architecture": [
+        "Question",
+        "Service guidance",
+        "Document checklist",
+        "Next steps"
+      ],
+      "outcome": "An under-development concept with a defined public direction.",
+      "limitations": "Features and kiosks are proposed directions. There is no official partnership, deployment or measured impact.",
+      "next": "Prototype and test the guidance experience before making service claims."
+    },
+    {
+      "slug": "pushpak",
+      "title": "Pushpak",
+      "subtitle": "Telemetry for disaster-response drone research.",
+      "category": "Engineering",
+      "year": "2026",
+      "status": "Collaborative research prototype",
+      "published": true,
+      "featured": false,
+      "summary": "A team project exploring GPS-independent coordination, perception and telemetry for disaster-response drone missions.",
+      "tags": [
+        "Zenoh",
+        "Telemetry",
+        "Robotics",
+        "Simulation"
+      ],
+      "repo": "https://github.com/SIH-Pushpak-Logistics/Pushpak",
+      "demo": "",
+      "image": "",
+      "imageAlt": "",
+      "visual": "pushpak",
+      "role": "Routerless Zenoh telemetry peer and two-laptop validation",
+      "team": "Team Pushpak · IIT Patna",
+      "upstream": "",
+      "recognition": "First place · InnoHack 3.0, IIT Patna internal SIH round",
+      "problem": "Disaster-response missions need robust coordination when ordinary network infrastructure is unavailable.",
+      "approach": "Within the team project, I worked on a routerless Zenoh telemetry peer and validated communication across two laptops. Other mission features were team work.",
+      "decisions": [
+        {
+          "title": "Test the peer link",
+          "body": "Two-laptop validation isolates the telemetry path from the rest of the drone system."
+        }
+      ],
+      "architecture": [
+        "Mission plan",
+        "Peer telemetry",
+        "Simulation",
+        "Review"
+      ],
+      "outcome": "Team Pushpak placed first with 93 marks at IIT Patna’s internal Smart India Hackathon round.",
+      "limitations": "Team mission capabilities were demonstrated in simulation; this does not establish equivalent physical drone performance or a national SIH win.",
+      "next": "Continue hardware integration and field validation with the team."
     }
   ],
   "events": [
     {
       "slug": "code-for-community-2",
-      "title": "GDG Code for Community · Second Edition",
+      "title": "Code for Community, Second Edition",
       "category": "Award",
-      "result": "2nd rank · Top five",
-      "date": "19 SEP 2026",
+      "result": "Runner-up",
+      "date": "2026",
       "location": "G H Raisoni College of Engineering and Management · Nagpur",
-      "summary": "Second rank among the top five at the second edition of GDG Code for Community.",
-      "story": "A new milestone in my hackathon journey: second rank in the top five at GDG Code for Community, second edition, on 19 September 2026. The event was held at G H Raisoni College of Engineering and Management (GHRCEMN), B-37-39/1 Wadi Link Road, Nagpur.",
+      "summary": "ESC earned runner-up recognition at Code for Community, Second Edition.",
+      "story": "We presented ESC as an adaptive learning workspace and earned runner-up recognition. The project connected quizzes, mastery tracking and personalised study guidance.",
       "projectSlug": "esc",
       "source": "",
       "published": true,
-      "media": []
+      "media": [],
+      "organizer": "GDG Nagpur",
+      "diaryPublished": true,
+      "reflection": "",
+      "cover": ""
     },
     {
       "slug": "drishti-chandigarh",
-      "title": "Faraway International Hackathon · Drishti",
+      "title": "FAR AWAY International Hackathon",
       "category": "Finalist",
       "result": "Finalist",
       "date": "2026",
       "location": "Chandigarh University",
-      "summary": "Finalists at Faraway International Hackathon, presenting Drishti: a human-in-the-loop examination-evaluation platform.",
-      "story": "Our team took Drishti to Faraway International Hackathon at Chandigarh University and finished as finalists. My contribution focused on research writing and the capture-system architecture. We built and demonstrated an examination-evaluation workflow with human review at its centre. The final-round experience strengthened both the project and our teamwork.",
+      "summary": "I attended the offline finals at Chandigarh University with the Drishti team.",
+      "story": "I travelled to Chandigarh University for the FAR AWAY offline finals with the Drishti team. We presented our examination-evaluation research prototype and finished as finalists.",
       "projectSlug": "drishti",
       "source": "https://www.linkedin.com/feed/update/urn:li:activity:7501359678518407168/",
       "published": true,
-      "media": []
+      "media": [],
+      "organizer": "Zuup",
+      "diaryPublished": true,
+      "reflection": "",
+      "cover": ""
     },
     {
       "slug": "build-with-swytchcode",
@@ -355,7 +584,11 @@
       "projectSlug": "",
       "source": "https://www.linkedin.com/feed/update/urn:li:activity:7491919267613888512/",
       "published": true,
-      "media": []
+      "media": [],
+      "diaryPublished": true,
+      "organizer": "",
+      "reflection": "",
+      "cover": ""
     },
     {
       "slug": "hack-and-jam",
@@ -369,7 +602,11 @@
       "projectSlug": "esc",
       "source": "",
       "published": true,
-      "media": []
+      "media": [],
+      "organizer": "Anjuman College of Engineering and Technology",
+      "diaryPublished": true,
+      "reflection": "",
+      "cover": ""
     },
     {
       "slug": "rit-quantathon",
@@ -377,13 +614,17 @@
       "category": "Finalist",
       "result": "Finalist",
       "date": "29–30 JUL 2026",
-      "location": "Rajalakshmi Institute of Technology · Chennai",
+      "location": "",
       "summary": "A 36-hour international hackathon exploring AI-assisted scientific workflows.",
-      "story": "My first international hackathon experience brought together materials research, rapid prototyping and teamwork in Chennai. The Catalyst project connects scientific investigation with an interactive workspace. My résumé records our finalist standing and my contribution to quantum VQE exploration.",
+      "story": "Our Catalyst team reached the RIT Quant-A-Thon finals. My part included quantum VQE exploration within a broader collaborative scientific workspace.",
       "projectSlug": "catalyst",
       "source": "https://www.linkedin.com/feed/update/urn:li:activity:7500301450691002369/",
       "published": true,
-      "media": []
+      "media": [],
+      "organizer": "Rajalakshmi Institute of Technology",
+      "diaryPublished": true,
+      "reflection": "",
+      "cover": ""
     },
     {
       "slug": "bharatiya-antariksh",
@@ -393,11 +634,15 @@
       "date": "2026",
       "location": "",
       "summary": "Exploring intelligent agriculture with AgroBot, connected sensing and data-driven insights.",
-      "story": "I received a Certificate of Participation from the Bharatiya Antariksh Hackathon 2026, presented by ISRO. My work explored an intelligent agriculture solution, including AgroBot soil-moisture monitoring and decision support.",
-      "projectSlug": "agrobot",
+      "story": "I received a certificate of participation in Bharatiya Antariksh Hackathon 2026. The exact project association remains to be confirmed.",
+      "projectSlug": "",
       "source": "https://www.linkedin.com/feed/update/urn:li:activity:7497640768942112768/",
       "published": true,
-      "media": []
+      "media": [],
+      "diaryPublished": false,
+      "organizer": "",
+      "reflection": "",
+      "cover": ""
     },
     {
       "slug": "webcmd-hackathon",
@@ -407,11 +652,15 @@
       "date": "2026",
       "location": "",
       "summary": "From individual AI answers to coordinated, evidence-based workflows.",
-      "story": "At the Webcmd Hackathon, we built COMET: a multi-agent system that breaks goals into tasks, coordinates specialist agents and assembles structured outputs. The project explored evidence-based research and live data integration through Agentr.",
+      "story": "COMET was a collaborative Webcmd Hackathon prototype. My visible contribution to the linked repository is documentation.",
       "projectSlug": "comet",
       "source": "https://www.linkedin.com/feed/update/urn:li:activity:7491823645829353472/",
       "published": true,
-      "media": []
+      "media": [],
+      "diaryPublished": false,
+      "organizer": "",
+      "reflection": "",
+      "cover": ""
     },
     {
       "slug": "iwsa-research",
@@ -425,7 +674,11 @@
       "projectSlug": "",
       "source": "",
       "published": true,
-      "media": []
+      "media": [],
+      "organizer": "",
+      "reflection": "",
+      "cover": "",
+      "diaryPublished": false
     },
     {
       "slug": "children-science-congress",
@@ -439,26 +692,34 @@
       "projectSlug": "",
       "source": "",
       "published": true,
-      "media": []
+      "media": [],
+      "organizer": "",
+      "reflection": "",
+      "cover": "",
+      "diaryPublished": false
     },
     {
       "slug": "build-what-moves-india-top-250",
       "title": "Build What Moves India · Top 250",
-      "category": "Finalist",
-      "result": "#118 of 250",
+      "category": "Selection",
+      "result": "National Top 250 · listed #118",
       "date": "2026",
       "location": "",
-      "summary": "Drishti was selected for the Build What Moves India Top 250 and placed 118th.",
-      "story": "Drishti was selected among the 250 projects in Build What Moves India. Our team placed 118th on the published list. The entry lists Aditya and Kanishk Ashish Dubey as the builders. We presented Drishti’s human-in-the-loop examination-evaluation workflow.",
+      "summary": "The Drishti team appears at #118 on the published Build What Moves India Top 250 selections list.",
+      "story": "Drishti appears as entry #118 in the published National Top 250 selections list, credited to Aditya and Kanishk Ashish Dubey. This is a selection record, not a claim of individual national rank or physical attendance.",
       "projectSlug": "drishti",
       "source": "https://buildwhatmovesindia.com/top-250",
       "published": true,
-      "media": []
+      "media": [],
+      "diaryPublished": false,
+      "organizer": "",
+      "reflection": "",
+      "cover": ""
     },
     {
       "slug": "fund-my-crazy-top-50",
       "title": "Fund My Crazy · Build in Public",
-      "category": "Finalist",
+      "category": "Selection",
       "result": "Top 50 · Build in Public",
       "date": "SEP 2026",
       "location": "",
@@ -467,35 +728,93 @@
       "projectSlug": "drishti",
       "source": "https://fundmycrazy.com/",
       "published": true,
-      "media": []
+      "media": [],
+      "diaryPublished": false,
+      "organizer": "",
+      "reflection": "",
+      "cover": ""
+    },
+    {
+      "organizer": "GDG Nagpur",
+      "reflection": "",
+      "cover": "",
+      "diaryPublished": true,
+      "media": [],
+      "slug": "agentic-hour-2026",
+      "title": "The Agentic Hour",
+      "category": "Award",
+      "result": "Winner · Tathya",
+      "date": "15 NOV 2026",
+      "location": "Nagpur",
+      "summary": "Tathya won The Agentic Hour, a GDG Nagpur in-person agent-building event.",
+      "story": "I presented Tathya at The Agentic Hour in Nagpur. The research project explores structured investigations, source attribution and human review. It was selected as the winning project.",
+      "projectSlug": "tathya",
+      "source": "https://gdg.community.dev/events/details/google-gdg-nagpur-presents-the-agentic-hour/",
+      "published": true
+    },
+    {
+      "organizer": "IIT Patna",
+      "reflection": "",
+      "cover": "",
+      "diaryPublished": true,
+      "media": [],
+      "slug": "innohack-3",
+      "title": "InnoHack 3.0",
+      "category": "Award",
+      "result": "First place · Team Pushpak",
+      "date": "2026",
+      "location": "IIT Patna",
+      "summary": "Team Pushpak placed first with 93 marks at IIT Patna’s internal Smart India Hackathon round.",
+      "story": "Team Pushpak presented its disaster-response drone research at InnoHack 3.0, IIT Patna’s internal Smart India Hackathon round. The team placed first with 93 marks.",
+      "projectSlug": "pushpak",
+      "source": "",
+      "published": true
     }
   ],
   "experience": [
     {
-      "title": "Freelance AI-Augmented Web Developer",
+      "title": "Founder",
+      "organization": "Evrayn",
+      "period": "2026 — Present",
+      "body": "I founded Evrayn and designed and developed its website. Studio serves client work, Labs holds experiments and Ventures explores products."
+    },
+    {
+      "title": "Freelance AI & Web Developer",
       "organization": "Self-employed · Remote",
       "period": "Feb 2026 — Present",
-      "body": "Scope, prototype, review, and deliver client websites. My workflow connects AI-assisted development with debugging, accessibility checks, deployment, and clear handover documentation."
+      "body": "I design and build portfolio websites, digital restaurant menus and custom AI agents, with frontend and UI/UX as my core practice."
     },
     {
       "title": "Sub-Coordinator",
-      "organization": "MechX Club · IIT Patna",
-      "period": "2025 — 2026",
-      "body": "Organised workshops on prompt engineering, AI-assisted development, Git, and CI/CD, and mentored juniors through rapid prototyping workflows."
+      "organization": "Mech-X Robotics Club · IIT Patna",
+      "period": "2026 — Present",
+      "body": "Student leadership in robotics activities, technical mentoring and collaborative building."
     }
   ],
   "education": {
-    "title": "BS–MS, Computer Science & Data Analytics",
+    "title": "Integrated BS–MS in Computer Science and Data Analytics",
     "organization": "Indian Institute of Technology Patna",
     "period": "2025 — 2030 (expected)",
-    "details": "CPI: 9.00 in Semester 1 · 8.96 in Semester 2"
+    "details": ""
   },
   "recognition": [
     {
-      "title": "GDG Code for Community · Second Edition",
-      "result": "2nd rank · Top five",
-      "date": "19 SEP 2026",
-      "body": "Second rank among the top five · G H Raisoni College of Engineering and Management, Nagpur."
+      "title": "The Agentic Hour · Tathya",
+      "result": "Winner",
+      "date": "15 NOV 2026",
+      "body": "GDG Nagpur in-person agent-building event."
+    },
+    {
+      "title": "InnoHack 3.0 · Team Pushpak",
+      "result": "First place · 93 marks",
+      "date": "2026",
+      "body": "IIT Patna internal Smart India Hackathon round."
+    },
+    {
+      "title": "Build What Moves India · Drishti",
+      "result": "National Top 250 · #118",
+      "date": "2026",
+      "body": "Published selections list entry #118."
     },
     {
       "title": "Hack & Jam",
@@ -520,34 +839,67 @@
       "result": "State-level selection",
       "date": "DEC 2021",
       "body": "Selected to represent the Vidarbha region at the state-level forum in Pune."
+    },
+    {
+      "title": "Code for Community, Second Edition · ESC",
+      "result": "Runner-up",
+      "date": "2026",
+      "body": "GDG Nagpur event; exact date remains to be confirmed."
+    },
+    {
+      "title": "FAR AWAY International Hackathon · Drishti",
+      "result": "Offline finalist",
+      "date": "2026",
+      "body": "Attended the finals at Chandigarh University."
+    },
+    {
+      "title": "Fund My Crazy · Drishti",
+      "result": "Top 50 · Build in Public",
+      "date": "2026",
+      "body": "Selection to the Build in Public stage."
+    },
+    {
+      "title": "Lokmat Times research coverage",
+      "result": "Research featured",
+      "date": "18 DEC 2021",
+      "body": "Coverage of the social-media and family-communication study."
     }
   ],
   "skills": [
     {
-      "title": "AI & orchestration",
+      "title": "Frontend development",
       "items": [
+        "HTML · CSS · JavaScript · TypeScript",
+        "React · Vite",
+        "Responsive interfaces",
+        "Creative interactions"
+      ]
+    },
+    {
+      "title": "UI/UX design",
+      "items": [
+        "Figma",
+        "Interface systems",
+        "Information architecture",
+        "Prototyping and visual storytelling"
+      ]
+    },
+    {
+      "title": "Agentic AI",
+      "items": [
+        "Custom AI agents",
         "Multi-agent workflows",
-        "Prompt engineering",
-        "API integrations",
-        "Model-assisted development"
+        "AI-powered product experiences",
+        "Tool integration"
       ]
     },
     {
-      "title": "Web & delivery",
-      "items": [
-        "JavaScript · HTML · CSS",
-        "React workflows",
-        "Figma · Adobe tools",
-        "Vercel · Firebase · Supabase"
-      ]
-    },
-    {
-      "title": "Hardware & research",
+      "title": "Supporting project experience",
       "items": [
         "NodeMCU · ESP32-S3",
         "Sensor telemetry",
-        "Academic writing",
-        "Optical & cost modelling"
+        "Research writing",
+        "API integration and deployment"
       ]
     }
   ],

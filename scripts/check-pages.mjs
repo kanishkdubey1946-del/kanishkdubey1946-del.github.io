@@ -28,11 +28,18 @@ for(const [key,base] of [['projects','projects'],['events','achievements'],['wri
   assert.equal(manifest.includes(base+'/'+entry.slug+'/index.html'),entry.published,key+' publication state: '+entry.slug);
  }
 }
+assert(content.projects.every(item=>item.published)&&content.events.every(item=>item.published)&&content.writing.every(item=>item.published),'Public content file must not contain drafts');
+assert(content.events.every(item=>item.media.every(media=>media.published!==false)),'Public content file must not contain unapproved media');
+for(const event of content.events)assert.equal(manifest.includes('hacke-diaries/'+event.slug+'/index.html'),event.diaryPublished===true,'Diary publication state: '+event.slug);
 const all=await Promise.all(manifest.map(p=>readFile(resolve(root,p),'utf8')));
 assert(!all.some(h=>h.includes('undefined')||h.includes('[object Object]')),'No template leakage');
 const entrance=await readFile(resolve(root,'index.html'),'utf8');
 assert(entrance.includes('Enter portfolio')&&entrance.includes('id="entry-spline"')&&entrance.includes('/public/entry.js'),'Robot entrance is present');
 assert(!entrance.includes('<spline-viewer'),'Entrance uses the badge-free Spline runtime canvas');
 assert(!entrance.includes('kanishk-presenting.jpg')&&!entrance.includes('entry-intro'),'Entrance stays a single static screen');
-assert((await readFile(resolve(root,'portfolio/index.html'),'utf8')).includes('Curious by nature.'),'Portfolio home is present');
+const portfolio=await readFile(resolve(root,'portfolio/index.html'),'utf8');
+assert(portfolio.includes('I design digital')&&portfolio.includes('Frontend developer')&&portfolio.includes('Evrayn'),'Professional portfolio home is present');
+assert(portfolio.includes('rel="canonical"')&&portfolio.includes('og:image'),'Portfolio SEO metadata is present');
+assert((await readFile(resolve(root,'hacke-diaries/index.html'),'utf8')).includes('Behind the builds.'),'HACKE DIARIES archive is present');
+assert((await readFile(resolve(root,'achievements/agentic-hour-2026/index.html'),'utf8')).includes('/hacke-diaries/agentic-hour-2026/'),'Recognition links to the diary');
 console.log('PASS: '+manifest.length+' static pages; '+checked+' local links/assets; published/draft routes; complete documents.');

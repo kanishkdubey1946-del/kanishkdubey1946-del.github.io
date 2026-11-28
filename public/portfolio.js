@@ -45,16 +45,31 @@
    catch{status.textContent='Copy isn’t available here. Select the email address above, or tap it to open your mail app.';}
  });
  const dialog=document.querySelector('.lightbox');
- let opener;
- document.querySelectorAll('[data-photo]').forEach(button=>button.addEventListener('click',()=>{
-   opener=button;dialog.querySelector('img').src=button.dataset.photo;
-   dialog.querySelector('img').alt=button.dataset.alt;
-   dialog.querySelector('p').textContent=button.dataset.caption||button.dataset.alt;
-   dialog.showModal();
+ const photoButtons=[...document.querySelectorAll('[data-photo]')];
+ let opener,photoIndex=0,previousOverflow='';
+ const showPhoto=()=>{
+   const photo=photoButtons[photoIndex];
+   if(!photo||!dialog)return;
+   const picture=dialog.querySelector('img');
+   picture.src=photo.dataset.photo;
+   picture.alt=photo.dataset.alt||'';
+   dialog.querySelector('p').textContent=photo.dataset.caption||photo.dataset.alt||'';
+   dialog.querySelector('.lightbox-count').textContent=(photoIndex+1)+' / '+photoButtons.length;
+   dialog.querySelector('.lightbox-previous').disabled=photoButtons.length<2;
+   dialog.querySelector('.lightbox-next').disabled=photoButtons.length<2;
+ };
+ const stepPhoto=direction=>{photoIndex=(photoIndex+direction+photoButtons.length)%photoButtons.length;showPhoto()};
+ photoButtons.forEach((button,index)=>button.addEventListener('click',()=>{
+   if(!dialog)return;
+   opener=button;photoIndex=index;showPhoto();previousOverflow=document.documentElement.style.overflow;
+   document.documentElement.style.overflow='hidden';dialog.showModal();dialog.querySelector('.lightbox-close').focus();
  }));
- dialog?.querySelector('button')?.addEventListener('click',()=>dialog.close());
+ dialog?.querySelector('.lightbox-close')?.addEventListener('click',()=>dialog.close());
+ dialog?.querySelector('.lightbox-previous')?.addEventListener('click',()=>stepPhoto(-1));
+ dialog?.querySelector('.lightbox-next')?.addEventListener('click',()=>stepPhoto(1));
+ dialog?.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'){e.preventDefault();stepPhoto(-1)}if(e.key==='ArrowRight'){e.preventDefault();stepPhoto(1)}});
  dialog?.addEventListener('click',e=>{if(e.target===dialog){const r=dialog.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dialog.close()}});
- dialog?.addEventListener('close',()=>opener?.focus());
+ dialog?.addEventListener('close',()=>{document.documentElement.style.overflow=previousOverflow;opener?.focus()});
  const footer=document.querySelector('.footer-bottom');
  if(footer){
    const button=document.createElement('button');button.className='motion-toggle';button.type='button';
