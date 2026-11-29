@@ -24,7 +24,7 @@ The curated diary preview now shows The Agentic Hour, InnoHack 3.0, and FAR AWAY
 
 - [Evrayn](https://evrayn.com/) — company site and public brand capture.
 - [Swastik Atharva's portfolio](https://swastikatharva.evrayn.com/?v=2) — public illustrated entrance capture. The suggested screenshot path was absent from the accessible GitHub profile repository, so a current public-site capture was used with the owner's approval.
-- [Tathya public research page](https://tathya-observatory.onrender.com/research) — public framework attribution and direction. The site was intermittently slow to respond during verification; the screenshot was captured from its public homepage.
+- Tathya's publicly visible research page informed framework attribution and direction. The approved screenshot was captured from the public homepage; its live URL is withheld pending separate disclosure approval.
 - [Kanishk's GitHub profile](https://github.com/kanishkdubey1946-del/kanishkdubey1946-del) — public identity and Drishti manuscript-in-preparation context.
 - [Official Commudle event](https://www.commudle.com/communities/knotic/events/build-with-swytchcode) and [KNOTiC case study](https://www.knotic.co/case-studies/swythcode) — event date, organizer, and Noida venue.
 
