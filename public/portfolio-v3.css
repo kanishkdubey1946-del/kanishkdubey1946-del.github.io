@@ -16,7 +16,7 @@ em{color:#6c55b8}
 .v3-hero-foot{border-top:1px solid var(--line);padding-top:22px;margin-top:48px;color:var(--muted);font-size:12px;line-height:1.7;letter-spacing:.015em}
 .v3-hero-visual{position:relative;align-self:stretch;display:flex;align-items:center;min-height:450px}
 .v3-hero-photo{width:100%;height:min(590px,73vh);background:#ece9e2;overflow:hidden}
-.v3-hero-photo img{width:100%;height:100%;object-fit:cover;object-position:42% center;filter:saturate(.84)}
+.v3-hero-photo img{width:100%;height:100%;object-fit:cover;object-position:center;filter:saturate(.84)}
 .v3-hero-stamp{position:absolute;left:-34px;bottom:3%;width:min(255px,67%);min-height:178px;padding:21px 23px;display:flex;flex-direction:column;justify-content:space-between;background:#302c43;color:#fff;box-shadow:10px 10px 0 #ddd8c9}
 .v3-hero-stamp span{font-size:10px;letter-spacing:.09em;color:#ddd9e9}
 .v3-hero-stamp strong{font-weight:500;font-size:29px;line-height:1.05;letter-spacing:-.055em}
